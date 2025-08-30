@@ -1,13 +1,12 @@
-
 # 👋 Hello, I'm Sanju Maity 🚀 | M.Tech CSE | AI/ML Enthusiast | DSA Expert
 
-[Portfolio](#) • [LinkedIn](#) • [GitHub](https://github.com/sanju-it13)
+[LinkedIn](https://www.linkedin.com/in/sanju-maity-b51460207/) • [GitHub](https://github.com/sanju-it13) • Email: [sanjumaity099@gmail.com](mailto:sanjumaity099@gmail.com)
 
 ---
 
 ## 🧑‍💻 About Me
 
-I'm a passionate **M.Tech CSE student** at **NIT Rourkela** with a strong foundation in **Data Structures & Algorithms** using C++, and a growing expertise in **AI & ML** using Python. Currently exploring **Advanced Statistics** and expanding my knowledge in the world of Artificial Intelligence and Machine Learning.
+I am a passionate **M.Tech CSE student** at **NIT Rourkela** with a strong foundation in **Data Structures & Algorithms** using C++. I am also diving deep into the world of **Artificial Intelligence & Machine Learning** with Python. Currently, I'm working on advanced statistical techniques to enhance my understanding of data-driven models.
 
 ---
 
@@ -37,17 +36,17 @@ I'm a passionate **M.Tech CSE student** at **NIT Rourkela** with a strong founda
 
 ## 🧩 Projects & Milestones
 
-* 📊 **AI/ML Models:** Worked on multiple AI & ML projects, including supervised and unsupervised learning algorithms.
-* ⚙️ **DSA Algorithms:** Implemented classic DSA algorithms to improve problem-solving skills and coding speed.
-* 🧮 **Advanced Statistics:** Applied statistical methods to real-world datasets for analysis and prediction tasks.
+* 📊 **AI/ML Models:** I have built several AI/ML models focused on both supervised and unsupervised learning algorithms.
+* ⚙️ **DSA Algorithms:** Implemented several classical DSA algorithms for practice and problem-solving efficiency.
+* 🧮 **Advanced Statistics:** Leveraging statistical methods for dataset analysis and predictive modeling.
 
 ---
 
 ## 🏅 Achievements
 
-* 👨‍🏫 **Currently pursuing M.Tech in CSE at NIT Rourkela**.
-* 📚 Completed several AI/ML certifications.
-* 🎯 Solved over 100+ DSA problems on various platforms like LeetCode, Codeforces.
+* 🎓 **M.Tech CSE student** at **NIT Rourkela**.
+* 📚 Completed various AI/ML certifications and continuously learning new techniques.
+* 🏅 Solved over 100+ DSA problems across competitive coding platforms like **LeetCode** and **Codeforces**.
 
 ---
 
@@ -63,18 +62,18 @@ I'm a passionate **M.Tech CSE student** at **NIT Rourkela** with a strong founda
 ## 🚀 Goals for 2025
 
 * 🔍 Master **Deep Learning** techniques using **TensorFlow** and **PyTorch**.
-* 📈 Explore more **AI/ML** domains like **NLP** and **Reinforcement Learning**.
-* 🎓 Contribute to **open-source** AI/ML repositories.
-* 🧑‍🏫 Mentor undergraduates in **Data Structures & Algorithms** and **AI/ML**.
+* 📈 Expand expertise in **AI/ML** fields such as **Natural Language Processing (NLP)** and **Reinforcement Learning**.
+* 🎓 Contribute to **open-source AI/ML projects** and publish tutorials for the community.
+* 🧑‍🏫 Mentor students in **Data Structures & Algorithms** and **AI/ML** fields.
 
 ---
 
 ## 📱 Connect With Me
 
 <div align="center">
-  [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanju-maity)
+  [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanju-maity-b51460207/)
   [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sanju-it13)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanjumaity099@gmail.com)
 </div>
 
 ---
@@ -104,7 +103,5 @@ I'm a passionate **M.Tech CSE student** at **NIT Rourkela** with a strong founda
 
 **💡 Philosophy:** *"Building solutions that matter, one algorithm at a time."*
 **⚡ Fun Fact:** *I believe AI will transform every aspect of our lives and I'm excited to be part of that journey!*
-
----
 
 
